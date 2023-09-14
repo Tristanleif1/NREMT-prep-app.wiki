@@ -10,9 +10,9 @@
 *As an authenticated user, when I successfully create a flash card set, I want to be redirected to its detail's page immediately. 
 
 # Create a new Quiz
-*As an authenticated user, I want to be able to create my own quiz from 10 EMS/EMT questions with the correct answers
-*As an authenticated user, If I make a mistake while creating a quiz (only include 9 questions) I want the proper error messages returned
-*As an authenticated user, when I successfully create a quiz, I want to be redirected to that quiz detail's page.
+* As an authenticated user, I want to be able to create my own quiz from 10 EMS/EMT questions with the correct answers
+* As an authenticated user, If I make a mistake while creating a quiz (only include 9 questions) I want the proper error messages returned
+* As an authenticated user, when I successfully create a quiz, I want to be redirected to that quiz detail's page.
 
 # My Quizzes
 * As an authenticated user, I should be able to go to a page where I can see the quizzes I have created.
