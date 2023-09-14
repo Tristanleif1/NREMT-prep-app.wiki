@@ -5,10 +5,10 @@
 * As a site visitor or authenticated user, when I click on one of the flashcard sets listed on the homepage, I want to that flashcard set rendered prominently in the center of the screen starting with the first flashcard's definition of that set. User should be able to click buttons to iterate through the deck and randomly shuffle the deck
 
 # Flashcards
-*As an authenticated user, I should be able to create a flashcard with a question and answer.
-*As an authenticated user, I should be able to read a flashcard I created.
-*As an authenticated user, I should be able to update a flashcard I created.
-*As an authenticated user, I should be able to delete a flashcard I created. 
+* As an authenticated user, I should be able to create a flashcard with a question and answer.
+* As an authenticated user, I should be able to read a flashcard I created.
+* As an authenticated user, I should be able to update a flashcard I created.
+* As an authenticated user, I should be able to delete a flashcard I created. 
 
 
 # Flashcard Set
