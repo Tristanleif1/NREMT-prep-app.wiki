@@ -22,7 +22,7 @@
 * As an authenticated user, I should be able to go to a page to view the flashcard sets I have created.
 * As an authenticated user, I should be able to edit or delete a flashcard set I have created.
 
-*My
+
 
 
 
