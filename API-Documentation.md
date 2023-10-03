@@ -356,7 +356,7 @@ Updates and returns an existing flashcard.
       "errors": validation_errors_to_error_messages(form.errors)
     }
     ```
-### Delete a Project
+### Delete a Flashcard
 
 Deletes an existing flashcard.
 
@@ -390,4 +390,419 @@ Deletes an existing flashcard.
       "errors": validation_errors_to_error_messages(form.errors)
     }
     ```
+
+## Flashcard Sets
+
+### Get all Flashcard sets
+
+Returns all the flashcard sets in the database.
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: '/api/flashcard-sets/'
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+   {
+    "flashcard_sets": [
+        {
+            "flashcards": [
+                {
+                    "answer": "contractions are 5 minutes apart",
+                    "flashcardSetId": 1,
+                    "id": 9,
+                    "question": "Which of the following is NOT an imminent sign that birthing is going to occur",
+                    "topicId": 4,
+                    "userId": 3
+                },
+                {
+                    "answer": "faster heart rates and respiration and lower average blood pressure",
+                    "flashcardSetId": 1,
+                    "id": 17,
+                    "question": "What are differences in vital signs in pediatric population?",
+                    "topicId": 1,
+                    "userId": 3
+                },
+    ```
+
+* Error Response: All errors
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": validation_errors_to_error_messages(form.errors)
+    }
+    ```
+### Create a Flashcard Set
+
+Creates and returns a new flashcard set.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: '/api/flashcard-sets/'
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+       ```json
+    {
+    "title": "Heart & Circulation,
+    "userId": 2
+}
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+    "flashcards": [],
+    "id": 6,
+    "title": "Heart & Circulation",
+    "userId": 4
+}
+
+
+
+* Error Response: All errors
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": validation_errors_to_error_messages(form.errors)
+    }
+    ```
+
+### Get details of a FlashcardSet from an id
+
+Returns the details of a flashcardSet specified by its id.
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: '/api/flashcard-sets/:flashcardSetId'
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+    "flashcards": [
+        {
+            "answer": "contractions are 5 minutes apart",
+            "flashcardSetId": 1,
+            "id": 9,
+            "question": "Which of the following is NOT an imminent sign that birthing is going to occur",
+            "topicId": 4,
+            "userId": 3
+        },
+        {
+            "answer": "faster heart rates and respiration and lower average blood pressure",
+            "flashcardSetId": 1,
+            "id": 17,
+            "question": "What are differences in vital signs in pediatric population?",
+            "topicId": 1,
+            "userId": 3
+        },
+        {
+            "answer": "palpate the brachial artery in the upper arm",
+            "flashcardSetId": 1,
+            "id": 18,
+            "question": "Where would you check a pulse in a pediatric patient",
+            "topicId": 2,
+            "userId": 3
+        },
+        {
+            "answer": "Secure the airway, administer 02, and transport to the hospital",
+            "flashcardSetId": 1,
+            "id": 24,
+            "question": "What is the treatment of AMS in pediatric population?",
+            "topicId": 1,
+            "userId": 3
+        }
+    ],
+    "id": 1,
+    "title": "Pediatrics",
+    "userId": 3
+}
+      ```
+
+* Error Response: All errors
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": validation_errors_to_error_messages(form.errors)
+    }
+    ```
+### Get all Flashcard Sets owned by the Current User
+
+Returns all the flashcard sets owned (created) by the current user.
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: '/api/flashcard-sets/my-sets'
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+   {
+    "my_flashcardSets": [
+        {
+            "flashcards": [
+                {
+                    "answer": "Remove to accomodate the transportation of the patient",
+                    "flashcardSetId": 2,
+                    "id": 4,
+                    "question": "What are you NOT supposed to do during the treatment of an impaled object?",
+                    "topicId": 5,
+                    "userId": 4
+                },
+                {
+                    "answer": "sinoatriual node",
+                    "flashcardSetId": 2,
+                    "id": 5,
+                    "question": "The electrical impulse generated in the right atrium is called the ____?",
+                    "topicId": 2,
+                    "userId": 4
+                },
+                {
+                    "answer": "avulsion",
+                    "flashcardSetId": 2,
+                    "id": 6,
+                    "question": "You are treating a patient that has been involved in a motor vehicle accident. You can lift a flap of skin on the patient's head. This type of injury is referred to as: ____",
+                    "topicId": 5,
+                    "userId": 4
+                },
+                {
+                    "answer": "heat stroke",
+                    "flashcardSetId": 2,
+                    "id": 7,
+                    "question": "Which kind of heat emergency is considered a true emergency?",
+                    "topicId": 3,
+                    "userId": 2
+                },
+                {
+                    "answer": "Large, muscular individual",
+                    "flashcardSetId": 2,
+                    "id": 10,
+                    "question": "Which patient characteristic does NOT represent a potential for violence?",
+                    "topicId": 3,
+                    "userId": 4
+                },
+                {
+                    "answer": "talk the patient down by reassuring the patient",
+                    "flashcardSetId": 2,
+                    "id": 12,
+                    "question": "A 29 year old male has taken LSD. The patient appears very anxious and in a panic state. He is showing signs of 
+                                paranoia. You should:",
+                    "topicId": 3,
+                    "userId": 4
+                },
+                {
+                    "answer": "death",
+                    "flashcardSetId": 2,
+                    "id": 13,
+                    "question": "What is the most serious side effect of alcohol consumption?",
+                    "topicId": 3,
+                    "userId": 4
+                },
+                {
+                    "answer": "not a significant mechanism of injury",
+                    "flashcardSetId": 2,
+                    "id": 14,
+                    "question": "You arrive on the scene of an acident where a 16 year old male fell approximately 12 feet. This is considered___: ",
+                    "topicId": 3,
+                    "userId": 4
+                },
+                {
+                    "answer": "Oversight of the patient-care aspects of an EMS system by the Medical Director",
+                    "flashcardSetId": 2,
+                    "id": 15,
+                    "question": "What is Medical Direction?",
+                    "topicId": 3,
+                    "userId": 4
+                },
+                {
+                    "answer": "What EMT's are allowed or trained to do",
+                    "flashcardSetId": 2,
+                    "id": 16,
+                    "question": "What is Scope of Practice?",
+                    "topicId": 3,
+                    "userId": 4
+                }
+            ],
+            "id": 2,
+            "title": "General Questions",
+            "userId": 4
+        },
+        {
+            "flashcards": [],
+            "id": 6,
+            "title": "New Flashcard Set through Postman",
+            "userId": 4
+        }
+    ]
+}    ```
+
+* Error Response: All errors
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": validation_errors_to_error_messages(form.errors)
+    }
+    ```
+### Edit a Flashcard Set
+
+Updates and returns an existing flashcard set.
+
+* Require Authentication: true
+* Require proper authorization: flashcard set must belong to the current user
+* Request
+  * Method: PUT
+  * URL: '/api/flashcard-sets/:flashcardId'
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+  {
+    "flashcards": [
+        {
+            "answer": "Remove to accomodate the transportation of the patient via edit",
+            "flashcardSetId": 2,
+            "id": 4,
+            "question": "What are you NOT supposed to do during the treatment of an impaled object?",
+            "topicId": 5,
+            "userId": 4
+           },
+        {
+            "answer": "sinoatriual node",
+            "flashcardSetId": 2,
+            "id": 5,
+            "question": "The electrical impulse generated in the right atrium is called the ____ edited?",
+            "topicId": 2,
+            "userId": 4
+        }
+     ],
+    "id": 2,
+    "title": "General Questions",
+    "userId": 4
+}
+
+
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+   {
+    "flashcards": [
+        {
+            "answer": "Remove to accomodate the transportation of the patient via edit",
+            "flashcardSetId": 2,
+            "id": 4,
+            "question": "What are you NOT supposed to do during the treatment of an impaled object?",
+            "topicId": 5,
+            "userId": 4
+        },
+        {
+            "answer": "sinoatriual node",
+            "flashcardSetId": 2,
+            "id": 5,
+            "question": "The electrical impulse generated in the right atrium is called the ____ edited?",
+            "topicId": 2,
+            "userId": 4
+        }
+    ],
+    "id": 2,
+    "title": "General Questions",
+    "userId": 4
+}   ```
+
+
+
+* Error Response: All errors
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": validation_errors_to_error_messages(form.errors)
+    }
+    ```
+### Delete a Flashcard Set
+
+Deletes an existing flashcard.
+
+* Require Authentication: true
+* Require proper authorization: Flashcard Set must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: '/flashcard-sets/:flashcardSetId'
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted"
+    }
+    ```
+
+* Error Response: All errors
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "errors": validation_errors_to_error_messages(form.errors)
+    }
+    ```
+
 
