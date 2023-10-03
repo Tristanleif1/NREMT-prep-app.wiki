@@ -1,10 +1,5 @@
 # `Rescue Ready`
 
-## Link to Live Site
-https://rescueready.onrender.com/
-
-## Database Schema Design
-<a href="https://dbdiagram.io/d/CAPSTONE-PROJECT-6500fbcd02bd1c4a5e73f0c2" target="_blank">Database Schema</a>
 
 ## API Documentation
 
