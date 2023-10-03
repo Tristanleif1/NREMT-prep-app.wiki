@@ -288,7 +288,8 @@ Creates and returns a new flashcard.
     "question": "What are you NOT supposed to do during the treatment of an impaled object?",
     "topicId": 3,
     "userId": 1
-}   ```
+}   
+    ```
 
 
 
@@ -333,7 +334,7 @@ Updates and returns an existing flashcard.
 
     ```json
     {
-      "id": 1,    ```json
+      "id": 1,   
      {
     "answer": "Stabilize the patient and prepare for immediate transport",
     "flashcardSetId": 3,
@@ -341,7 +342,8 @@ Updates and returns an existing flashcard.
     "question": "You arrive to find a 48 year old male complaining that his chest feels heavy. The patient is awake and talking to you. During your assessment, you note that his skin is pale, cool, and clammy. Your first step is to:",
     "topicId": 2,
     "userId": 1
-       }   ```
+       }   
+       ```
 
 
 
@@ -460,6 +462,7 @@ Creates and returns a new flashcard set.
     "title": "Heart & Circulation,
     "userId": 2
 }
+ ```
 
 * Successful Response
   * Status Code: 200
@@ -474,7 +477,7 @@ Creates and returns a new flashcard set.
     "title": "Heart & Circulation",
     "userId": 4
 }
-
+     ```
 
 
 * Error Response: All errors
@@ -672,7 +675,8 @@ Returns all the flashcard sets owned (created) by the current user.
             "userId": 4
         }
     ]
-}    ```
+}    
+      ```
 
 * Error Response: All errors
   * Status Code: 401
@@ -755,7 +759,8 @@ Updates and returns an existing flashcard set.
     "id": 2,
     "title": "General Questions",
     "userId": 4
-}   ```
+}  
+       ```
 
 
 
