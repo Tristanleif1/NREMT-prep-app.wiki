@@ -458,12 +458,12 @@ Creates and returns a new flashcard set.
     * Content-Type: application/json
   * Body:
 
-       ```json
+   ```json
     {
     "title": "Heart & Circulation,
     "userId": 2
-}
-           ```
+      }
+    ```
 
 * Successful Response
   * Status Code: 200
@@ -477,7 +477,7 @@ Creates and returns a new flashcard set.
     "id": 6,
     "title": "Heart & Circulation",
     "userId": 4
-}
+     }
      ```
 
 
