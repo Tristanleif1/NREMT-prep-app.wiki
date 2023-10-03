@@ -272,7 +272,8 @@ Creates and returns a new flashcard.
     "topicId": 3,
     "question": "What are you NOT supposed to do during the treatment of an impaled object?",
     "answer": "Remove to accomodate the transportation of the patient"
-}
+}   
+        ```
 
 * Successful Response
   * Status Code: 200
@@ -462,7 +463,7 @@ Creates and returns a new flashcard set.
     "title": "Heart & Circulation,
     "userId": 2
 }
- ```
+           ```
 
 * Successful Response
   * Status Code: 200
